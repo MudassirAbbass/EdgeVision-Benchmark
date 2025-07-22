@@ -1,0 +1,43 @@
+{
+  "platform": "Windows AMD64",
+  "python": "3.12.16",
+  "backend": "NumPy synthetic stripes",
+  "warmup": 10,
+  "threads": null,
+  "norm": null,
+  "results": [
+    {
+      "model": "centroids_4.npy",
+      "model_bytes": 256,
+      "images": 64,
+      "measured_calls": 320,
+      "accuracy": 0.984375,
+      "median_ms": 0.0094,
+      "p95_ms": 0.010405000000000001,
+      "mean_ms": 0.010089375000000001,
+      "process_peak_mib": 31.52
+    },
+    {
+      "model": "centroids_16.npy",
+      "model_bytes": 2176,
+      "images": 64,
+      "measured_calls": 320,
+      "accuracy": 1.0,
+      "median_ms": 0.0209,
+      "p95_ms": 0.032205,
+      "mean_ms": 0.022435937499999996,
+      "process_peak_mib": 31.402
+    },
+    {
+      "model": "centroids_32.npy",
+      "model_bytes": 8320,
+      "images": 64,
+      "measured_calls": 320,
+      "accuracy": 0.96875,
+      "median_ms": 0.0145,
+      "p95_ms": 0.01933500000000001,
+      "mean_ms": 0.0168653125,
+      "process_peak_mib": 31.879
+    }
+  ]
+}

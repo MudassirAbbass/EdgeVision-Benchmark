@@ -1,0 +1,45 @@
+{
+  "metrics": {
+    "Trials": 25,
+    "Threads": 2,
+    "System": "AMD64"
+  },
+  "rows": [
+    [
+      "Fire 5",
+      0.489,
+      9.227,
+      73.258,
+      "67.5%"
+    ],
+    [
+      "Fire 9",
+      2.903,
+      11.657,
+      37.714,
+      "87.5%"
+    ]
+  ],
+  "columns": [
+    "Exit",
+    "Graph MB",
+    "p50 ms",
+    "p95 ms",
+    "Accuracy"
+  ],
+  "chart": [
+    73.258,
+    37.714
+  ],
+  "caption": "95th percentile latency in milliseconds",
+  "note": "Comparison of two SqueezeNet truncation depths on this server CPU after 100 warm-up examples. Excludes image resize and prototype lookup. Evaluate on your target device before deployment.",
+  "source": "UCI Digits",
+  "model": "SqueezeNet 1.1",
+  "parameter": 25.0,
+  "query": "",
+  "elapsed_ms": 16018,
+  "assets": {
+    "digits.csv.gz": "09f66e6debdee2cd2b5ae59e0d6abbb73fc2b0e0185d2e1957e9ebb51e23aa22",
+    "squeeze.onnx": "1eeff551a67ae8d565ca33b572fc4b66e3ef357b0eb2863bb9ff47a918cc4088"
+  }
+}
